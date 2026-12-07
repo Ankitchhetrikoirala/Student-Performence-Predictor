@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Intelligent Academic AI Agent (BTAM531)
 
 An autonomous **Utility-Based & Goal-Based Intelligent AI Agent** built in Python + Flask + SQLite (`academic_agent.db`) that perceives student academic/study indicators, predicts outcomes via a Hybrid ML World Model, computes utility `U(s)`, searches counterfactual interventions, executes autonomous study-plan & alert actuators, and learns across interactions.
@@ -15,3 +16,6 @@ python train_model.py
 python app.py
 ```
 Then open `http://127.0.0.1:8000` in your browser.
+=======
+# Student-Performence-Predictor
+>>>>>>> 98c8ce6f28dedb9cf45d6d1306c163746834d69b
