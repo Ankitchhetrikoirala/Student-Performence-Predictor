@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.db
+model_artifact.json
+.venv/
+venv/
+.DS_Store
